@@ -38,5 +38,5 @@ While Difido is intended to use with various testing framework, it has a strong 
 * Change folder to the server folder and type 
 > java -jar difido-reports-server-1.0-SNAPSHOT-jar-with-dependencies.jar
 * Open the runner and launch your scenario
-* Open your browser and navigate to <server host>:<server port>
-* Click on the execution and see the reports
+* Open your browser and navigate to: \<server host\>:\<server port\>
+* Click on the execution and browse the reports
