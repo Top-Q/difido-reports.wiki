@@ -21,7 +21,7 @@ mail.password=mysecretpassword
 mail.cc.address=otherdestination@mycompany.com
 ~~~~
 
-If you want to send mail to a Gmail address, you configuration should look something like this:
+If you want to send mail from a Gmail address, you configuration should look something like this:
 
 ~~~~
 enable.mail=true
