@@ -49,8 +49,12 @@ path.data=data/index                   -  Location of the Elasticsearch data
 
 
 ## Usage
-* Change folder to the server folder and type 
-> java -jar difido-reports-server-1.0-SNAPSHOT-jar-with-dependencies.jar
-* Open the runner and launch your scenario
+* To launch the server click on the *run.bat* file that is located in the *bin* folder
+* Open the runner and launch your scenario. If the runner is already running, make sure to init the reports.
 * Open your browser and navigate to: \<server host\>:\<server port\>
 * Click on the execution and browse the reports
+
+## Kibana Integration
+* To integrate Kibana, [download](https://www.elastic.co/downloads/kibana) and extract it to your machine
+* Launch it by running the *kibana.bat* file that is located in the Kibana bin folder.
+* Open your browser and navigate to: \<Kibana host\>:5601
