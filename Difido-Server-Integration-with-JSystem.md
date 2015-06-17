@@ -3,23 +3,37 @@ While Difido is intended to use with various testing framework, it has a strong 
 
 **Notice:** The remote difido reporter exists only in JSystem version 6.1.01 and up.
 
+## Prerequisite
+* Access to the Difido source repository.
+* Java JDK installed and the appropriate environment variables configured.
+* Maven 3 exists and the appropriate environment variables configured.
+* For direct access to the source repository, a Git client is also required.
+
+
 ## Server Side
 ### Building the server from sources
-* Download and build the [Difido Server](https://github.com/itaiag/difido-reports/tree/master/difido-server/difido-report-server) project. Notice that you may also need to download and build the [Difido Report Common](https://github.com/itaiag/difido-reports/tree/master/difido-reports-common) project
-* After building the Difido Server project copy from the _target_ folder the _difido-reports-server-1.0-SNAPSHOT-jar-with-dependencies.jar_ jar file to a different folder.
-* From the root folder of the Difido server project, copy the _docRoot_ to new created folder
+* Download or clone the [Difido repository](https://github.com/itaiag/difido-reports/tree/master/difido-server) 
+* Open your operating system console, change folder to the _difido-reports-common_ and run
+````
+> mvn clean install
+````
+* Change folder to _difido-server/difido-report-server_ and run again
+
+~~~~
+> mvn clean install
+~~~~
+
+* If the build went successfully, the server will be in the target folder of the _difido-report-server_ folder. 
 
 ### Configuring the server
-* The server configuration file is located next to the server jar file. The name of the file is _difido_config.properties_. If no configuration file exists, a new file with default values will be created at the first execution of the server.
-* The configuration includes the following fields: 
+* The server configuration files exist the _config_ folder. Open for edit the _difido_config.properties_ file.
 
-**base_uri=http://localhost:8080/api/**   -   The folder entry point. Use it to set the server host and port.
-
-**max_execution_idle_time_in_seconds=60**   -   The maximum period of time in seconds in which the server is allowed to be idle before closing the current execution.
-
-**doc_root_folder=docRoot**     -    Location of the static HTML files 
-
-
+~~~~
+base.uri=http://localhost:8080/api/    -   The folder entry point. Use it to set the server host and port.
+max.execution.idle.time.in.seconds=60  -   The maximum period of time in seconds in which the server is allowed to be idle before closing the current execution.
+doc.root.folder=docRoot                -    Location of the static HTML files 
+path.data=data/index                   -  Location of the Elasticsearch data
+```
 
 ## JSystem Side
 * Open JSystem
