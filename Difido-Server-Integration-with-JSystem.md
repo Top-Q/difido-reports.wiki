@@ -58,3 +58,5 @@ path.data=data/index                   -  Location of the Elasticsearch data
 * To integrate Kibana, [download](https://www.elastic.co/downloads/kibana) and extract it to your machine
 * Launch it by running the *kibana.bat* file that is located in the Kibana bin folder.
 * Open your browser and navigate to: \<Kibana host\>:5601
+* At the *settings->indices* page, select **report***  as the index name.
+* In the *Time-field name*, select the **executionTimestamp** field.
