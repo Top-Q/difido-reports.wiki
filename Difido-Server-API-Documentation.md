@@ -16,7 +16,7 @@ Method: POST
 Content Type: application/json
 
 Body:
-````
+~~~~json
 {
    "description":"<Execution description>",
    "executionProperties":{
@@ -26,7 +26,7 @@ Body:
    "shared":false,
    "forceNew":false
 }
-````
+~~~~
 **Response**
 
 The call will return the execution id
@@ -59,14 +59,14 @@ Method: POST
 Content Type: application/json
 
 Body:
-````
+~~~~json
 {
    "type":"machine",
    "name":"<Machine name>",
    "status":"success",
    "children":null
 }
-````
+~~~~
 **Response**
 
 The call will return index of the added machine in the execution
@@ -89,7 +89,7 @@ Method: PUT
 Content Type: application/json
 
 Body:
-````
+~~~~json
 {
    "type":"machine",
    "name":"agmon-PC",
@@ -146,7 +146,7 @@ Body:
       }
    ]
 }
-````
+~~~~
 
 ## Test Details Resource
 
@@ -161,7 +161,7 @@ Method: POST
 Content type: application/json
 
 Body:
-````
+~~~~json
 {
    "name":"reporterWithLinkToTest",
    "uid":"431438075599-2",
@@ -200,7 +200,7 @@ Body:
    ]
    
 }
-````
+~~~~
 
 ### Add File to Test
 This service is used to add attachments to tests. The attachments can be images, text or binary files. 
