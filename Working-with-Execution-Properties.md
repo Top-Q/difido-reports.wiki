@@ -9,7 +9,7 @@ If you want to avoid stressing the table and limit the type of properties you ca
 ## Adding Properties from the API
 In the create new execution api, you can pass *Execution Details* json. In the json you can add *description* field from type string and a list of key value pairs (map), that describes the execution properties. 
 
-More information can be found on the API page (TBD)
+More information can be found on the [API Page](Difido-Server-API-Documentation).
 
 ## Adding properties from JSystem
 Difido can work with various frameworks, but a good usage example is the integration with the JSystem framework. 
