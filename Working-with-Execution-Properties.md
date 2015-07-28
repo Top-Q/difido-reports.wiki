@@ -36,5 +36,6 @@ custom.execution.properties=user;env;version
 ````
 
 After relaunching the server, only properties with the specified keys will be added to the executions. 
+
 **Notice:** if the list is empty or if the field does not exist in the configuration file, all properties will be allowed. 
 
