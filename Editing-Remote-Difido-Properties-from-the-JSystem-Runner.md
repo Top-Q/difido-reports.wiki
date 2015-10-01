@@ -27,7 +27,7 @@ add.generic.tabs=jsystem.treeui.genericTabs.RemoteDifidoPropertiesTab
 
 Restart the runner for the changes to take affect. 
 
-## Usage ## 
+## Usage ##
 In the runner GUI you will now see a new tab under the name *Remote Difido Properties*. You can now edit each one of the properties. Click on the *Save* button when finished. 
 
 There is no need to init the reports after each change.
