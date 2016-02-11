@@ -29,7 +29,6 @@ While Difido is intended to use with various testing framework, it has a strong 
 * The server configuration files exist the _config_ folder. Open for edit the _difido_config.properties_ file.
 
 ~~~~
-base.uri=http://localhost:8080/api/    -   The folder entry point. Use it to set the server host and port.
 max.execution.idle.time.in.seconds=60  -   The maximum period of time in seconds in which the server is allowed to be idle before closing the current execution.
 doc.root.folder=docRoot                -    Location of the static HTML files 
 path.data=data/index                   -  Location of the Elasticsearch data
