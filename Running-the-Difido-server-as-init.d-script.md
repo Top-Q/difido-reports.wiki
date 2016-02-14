@@ -1,8 +1,8 @@
 # Running the Difido server as init.d script
 
-You may want to run the Difido server immediately after system boot. If this is the case, and you are using some flavor of Linux as the machine OS, adding startup script to the init.d folder can be a good way to accomplish just that. 
+You may want to run the Difido server immediately after system boot. If this is the case, and you are using some flavor of Linux as the machine OS, adding a startup script to the init.d folder can be a good way to accomplish just that. 
 
-First, you will need a script that can start, stop and restart the server. You can copy the **difido** script that is located in the bin folder in the Difido server assembly. The script should look something like that:
+First, you will need a script that can start, stop and restart the server. You can copy the _difido_ script that is located in the bin folder in the _Difido server_ assembly. The script should look something like that:
 
 ~~~~sh
 #!/bin/bash
@@ -47,7 +47,7 @@ Change folder to the /etc/init.d and register your script using the following co
 sudo update-rc.d difido defaults
 `````
 
-This is it. now the server will be launched when automatically after boot and will be closed when the machine is about to shutdown.
+This is it. now the server will be launched automatically after boot and will be closed when the machine is about to shutdown.
 In addition, you can start, stop and restart the server using the following commands
 
 ``````
