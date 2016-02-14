@@ -1,4 +1,4 @@
-# Running the Difido server as init.d script
+# Running the Difido server with init.d script
 
 You may want to run the Difido server immediately after system boot. If this is the case, and you are using some flavor of Linux as the machine OS, adding a startup script to the init.d folder can be a good way to accomplish just that. 
 
