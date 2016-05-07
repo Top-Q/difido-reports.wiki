@@ -1,4 +1,5 @@
-# Difido Server Integration with JSystem
+# Running Locally with JSystem
+
 While Difido is intended to use with various testing framework, it has a strong integration with the [JSystem](https://github.com/Top-Q/jsystem) framework.
 
 **Notice:** The remote difido reporter exists only in JSystem version 6.1.01 and up.
@@ -22,4 +23,3 @@ While Difido is intended to use with various testing framework, it has a strong 
 * Open the runner and launch your scenario. If the runner is already running, make sure to init the reports.
 * Open your browser and navigate to: \<server host\>:\<server port\>
 * Click on the execution and browse the reports
-
