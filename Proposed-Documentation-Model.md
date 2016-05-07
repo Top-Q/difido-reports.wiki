@@ -11,7 +11,12 @@
 * The Difido Server
     * Installation (Prerequisite, Windows, Linux)
     * Launching (init.d, nohup)
-    * Configuring the server
-    * Configuring the client
+    * Basic Server Configuration
+    * Basic Client Confgiuration
+* Server Advanced Features
+    * Sending mails
+    * Execution Properties
+    * ElasticSearch and Kibana
+    * Shared Executions
 * Developer
     * Server API
