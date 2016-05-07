@@ -3,9 +3,7 @@
 * Overview
     * Features
     * Demo
-* Running Locally with TestNG
-    * Adding Dependencies
-    * API
+* [[Running Locally with TestNG|Running-Locally-with-TestNG]] 
 * Running Locally with NUnit
 * Running Locally with JSystem
 * The Difido Server
