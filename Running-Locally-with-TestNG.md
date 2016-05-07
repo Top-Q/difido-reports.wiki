@@ -3,7 +3,10 @@
 Difido can use with the TestNG framework to create flexible reports that can be viewed at run-time.
 
 
-## Adding the Difido to your POM file
+## Adding the Difido to the project
+
+### Maven
+
 Since Difido is not yet available in the central Maven repositories, you will need to add JSystem as a repository in your project POM file
 ~~~~ xml
 <repositories>
@@ -17,11 +20,11 @@ Since Difido is not yet available in the central Maven repositories, you will ne
 The Difido project
 
 ~~~~~ XML
-    <dependency>
+<dependency>
 	<groupId>il.co.topq.difido</groupId>
 	<artifactId>difido-reports-common</artifactId>
-	<version>1.3-SNAPSHOT</version>
-    </dependency>
+	<version>1.3</version>
+</dependency>
 
 ~~~~
 
