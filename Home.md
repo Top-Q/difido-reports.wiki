@@ -11,7 +11,7 @@
     * Launching (init.d, nohup)
     * Basic Server Configuration
     * Basic Client Confgiuration
-* Server Advanced Features
+* [[Server Advanced Features|Server-Advanced-Features]]
     * Sending mails
     * Execution Properties
     * ElasticSearch and Kibana
