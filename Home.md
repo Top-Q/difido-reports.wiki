@@ -6,11 +6,7 @@
 * [[Running Locally with TestNG|Running-Locally-with-TestNG]] 
 * Running Locally with NUnit
 * Running Locally with JSystem
-* The Difido Server
-    * Installation (Prerequisite, Windows, Linux)
-    * Launching (init.d, nohup)
-    * Basic Server Configuration
-    * Basic Client Confgiuration
+* [[The Difido Server|The-Difido-Server]]  
 * [[Server Advanced Features|Server-Advanced-Features]]
     * Sending mails
     * Execution Properties
