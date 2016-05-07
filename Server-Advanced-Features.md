@@ -162,3 +162,6 @@ The main object that you can use in your template is called $meta, and it has th
 
 ~~~~
 
+## ElasticSearch and Kibana
+
+## Shared Executions
