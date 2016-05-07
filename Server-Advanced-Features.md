@@ -1,9 +1,11 @@
-# Sending mails from the Difido server
+# Server Advanced Features
+
+## Sending mails from the Difido server
 
 The Difido server now supports sending mails at the end of the execution. The mail can contain different attributes of the execution like the overall, failed and warning tests in the execution, the number of machines that were reported to it and a link to the HTML report.
 
 
-## Configuring SMTP details
+### Configuring SMTP details
 
 To enable it, you will need to enable sending mails and to specify your organization SMTP details in the *difido_config.properties* configuration file
 
@@ -37,7 +39,7 @@ mail.cc.address=otherdestination@gmail.com
 
 **IMPORTANT:** You will probably also need to change your Gmail settings and to [allow access for less secure apps](https://www.google.com/settings/security/lesssecureapps).
 
-## Changing the mail body
+### Changing the mail body
 
 You can also change the template of the mail body. The template file *mail.vm* is kept in the *configuration* folder.
 The server is using [Velocity](https://velocity.apache.org/) as the template language, so you can use all the power of it for creating more interesting messages.
