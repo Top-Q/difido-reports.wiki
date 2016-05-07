@@ -8,10 +8,10 @@ The information is then shown in the *Execution List*. The description will be s
 
 If you want to avoid stressing the table and limit the type of properties you can configure the allowed properties in the server configuration file as described later on.
 
-## Adding Properties from the API
+### Adding Properties from the API
 In the create new execution api, you can pass *Execution Details* json. In the json you can add *description* field from type string and a list of key value pairs (map), that describes the execution properties. 
 
-More information can be found on the [API Page](Difido-Server-API-Documentation).
+More information can be found on the [[API Page|Server-API]].
 
 ## Adding properties from JSystem
 Difido can work with various frameworks, but a good usage example is the integration with the JSystem framework. 
@@ -27,7 +27,7 @@ execution.properties=user=Itai;env=qa03;version=6.32.0123
 In the *execution.description* field, you can add the description of the execution and in the *execution.properties* you can add a semicolon separated list of key values. 
 Notice that this file is read only when the JSystem is launched, so you will need to restart the runner in order for any changes to take affect.
 
-## Filtering properties
+### Filtering properties
 Since every execution property is added as a new column to the execution list table, You may not want to permit every user to add any execution property.
 
 To filter the properties, shutdown the server, open for edit the configuration file (difido_config.properties), and locate the *custom.execution.properties* field.
