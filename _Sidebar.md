@@ -7,7 +7,7 @@
 * [[The Difido Server|The-Difido-Server]]  
 * [[Server Advanced Features|Server-Advanced-Features]]
     * Sending mails
-    * Execution Properties
+    * [[Execution Properties|Execution-Properties]]
     * ElasticSearch and Kibana
     * Shared Executions
 * [[Developers|Developers]]
