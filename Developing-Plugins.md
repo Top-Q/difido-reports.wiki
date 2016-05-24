@@ -56,7 +56,7 @@ plugin.classes=my.plugin.package.MyAwesomePlugin
 
 ## Mail Plugin
 The Difido server is using the plugin mechanism for sending mails at the end of the execution. Understanding the mechanism allows you to easily change the content of the emails that are sent. 
-To to that, all you need to do is to extend the **DefaultMailPlugin** and override the appropriate *private* methods.
+To to that, all you need to do is to extend the **DefaultMailPlugin** and override the appropriate *private* methods, and add your plugin to the server as explained in the previous sections.
 
 ~~~~ Java
 public class MyMailPlugin extends DefaultMailPlugin {
