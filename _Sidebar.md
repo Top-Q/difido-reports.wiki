@@ -6,7 +6,7 @@
 * [[Running Locally with JSystem|Running-Locally-with-JSystem]]
 * [[The Difido Server|The-Difido-Server]]  
 * [[Server Advanced Features|Server-Advanced-Features]]
-    * Sending mails
+    * [[Sending mails|Sending-Mails]]
     * [[Execution Properties|Execution-Properties]]
     * ElasticSearch and Kibana
     * Shared Executions
