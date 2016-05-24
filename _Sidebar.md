@@ -11,7 +11,8 @@
     * [[Execution Properties|Execution-Properties]]
     * ElasticSearch and Kibana
     * Shared Executions
-* [[Developers|Developers]]
+* Developers
+    * [[Building the Server From Sources|Building-the-server-from-sources]]
     * [[Server API|Server-API]]
     * Developing Plugins
     * High Level Architecture
