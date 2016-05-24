@@ -6,14 +6,15 @@
     * [[JSystem|Running-Locally-with-JSystem]]
 * [[The Difido Server|The-Difido-Server]]
     * [[Getting Started|Getting-Started]]
-    * [[Sending mails|Sending-Mails]]
-    * [[Execution Properties|Execution-Properties]]
     * [[Running as Linux Service|Running-as-Linux-Service]]
-    * ElasticSearch and Kibana
+    * [[Execution Properties|Execution-Properties]]
     * Shared Executions
+    * [[Sending mails|Sending-Mails]]
+    * ElasticSearch and Kibana
     * Backup
 * Developers
     * [[Building the Server|Building-the-server-from-sources]]
+    * High Level Architecture    
     * [[Server API|Server-API]]
     * [[Developing Plugins|Developing-Plugins]]
-    * High Level Architecture
+    
