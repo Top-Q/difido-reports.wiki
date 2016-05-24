@@ -1,4 +1,4 @@
-# The Difido Server
+# Getting Started
 
 ## Installation Prerequisite
 
