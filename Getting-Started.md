@@ -4,6 +4,9 @@
 
 * Java 8
 
+## Folder Structure
+
+
 ## Running the Server
 [[Download | https://github.com/Top-Q/difido-reports/releases]] and extract the server to your machine 
 
