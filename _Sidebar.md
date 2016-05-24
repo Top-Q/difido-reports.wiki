@@ -1,11 +1,10 @@
-* Overview
-    * [[Report Server Features|Report-Server-Features]]
+* Overview   
     * Demo
 * Binders
     * [[TestNG|Running-Locally-with-TestNG]] 
     * NUnit
     * [[JSystem|Running-Locally-with-JSystem]]
-* The Difido Server
+* [[The Difido Server|The-Difido-Server]]
     * [[Getting Started|Getting-Started]]
     * [[Sending mails|Sending-Mails]]
     * [[Execution Properties|Execution-Properties]]
