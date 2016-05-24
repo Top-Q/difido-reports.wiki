@@ -1,4 +1,4 @@
-# Report Server Features
+# The Difido Server
 
 ## Reports 
 * Real time report display. The HTML reports are visible during run-time from a web interface.
