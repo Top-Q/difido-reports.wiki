@@ -28,8 +28,52 @@ After creating your project, add the Difido server artifact as a dependency in y
 	</dependency>
 ~~~~
 
-### Implement Plugin Interface
-Currently there is only a single plugin interface, the 'ExecutionPlugin' interface. Implementing this interface will allow you to receive event at the end of each execution.
+### Plugin Implementation
+Currently there is only a single plugin interface, the **ExecutionPlugin** interface. Implementing this interface will allow you to receive event at the end of each execution.
+
+~~~~ Java
+public class MyAwesomePlugin implements ExecutionPlugin {
+
+	public String getName() {
+		return "MyAwesomePlugin";
+	}
+
+	public void onExecutionEnded(ExecutionMetadata metadata) {
+		//TODO: Do something cool with it.
+	}
+
+}
+~~~~
+
+### Adding the Plugin
+
+When the plugin is ready, pack it to a jar and copy it to the server **plugin** folder.
+Shutdown the server and add your plugin class full name to the **plugin.classes** property in the **config/difido_config.properties**. For example:
+
+~~~~ Properties
+plugin.classes=my.plugin.package.MyAwesomePlugin 
+~~~~
+
+## Mail Plugin
+The Difido server is using the plugin mechanism for sending mails at the end of the execution. Understanding the mechanism allows you to easily change the content of the emails that are sent. 
+To to that, all you need to do is to extend the **DefaultMailPlugin** and override the appropriate *private* methods.
+
+~~~~ Java
+public class MyMailPlugin extends DefaultMailPlugin {
+
+	public String getName() {
+		return "MyMailPlugin";
+	}
+
+	@Override
+	public String getMailSubject() {
+		return "My customed mail subject";
+	}
+
+}
+
+~~~~
 
 ## Plugin Lifecycle
 Remember that at every event a new instance of your plugin is created and destroyed immediately after. If you want to save any state you will need to save it externally, e.g. file.
+
