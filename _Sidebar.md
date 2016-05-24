@@ -5,7 +5,8 @@
     * [[TestNG|Running-Locally-with-TestNG]] 
     * NUnit
     * [[JSystem|Running-Locally-with-JSystem]]
-* [[The Difido Server|The-Difido-Server]] 
+* The Difido Server
+    * [[Getting Started|Getting-Started]]
     * [[Sending mails|Sending-Mails]]
     * [[Execution Properties|Execution-Properties]]
     * ElasticSearch and Kibana
