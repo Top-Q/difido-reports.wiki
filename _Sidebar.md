@@ -15,5 +15,5 @@
 * Developers
     * [[Building the Server|Building-the-server-from-sources]]
     * [[Server API|Server-API]]
-    * Developing Plugins
+    * [[Developing Plugins|Developing-Plugins]]
     * High Level Architecture
