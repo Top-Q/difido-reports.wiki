@@ -12,7 +12,7 @@
     * ElasticSearch and Kibana
     * Shared Executions
 * Developers
-    * [[Building the Server From Sources|Building-the-server-from-sources]]
+    * [[Building the Server|Building-the-server-from-sources]]
     * [[Server API|Server-API]]
     * Developing Plugins
     * High Level Architecture
