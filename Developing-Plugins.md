@@ -29,4 +29,7 @@ After creating your project, add the Difido server artifact as a dependency in y
 ~~~~
 
 ### Implement Plugin Interface
+Currently there is only a single plugin interface, the 'ExecutionPlugin' interface. Implementing this interface will allow you to receive event at the end of each execution.
 
+## Plugin Lifecycle
+Remember that at every event a new instance of your plugin is created and destroyed immediately after. If you want to save any state you will need to save it externally, e.g. file.
