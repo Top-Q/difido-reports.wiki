@@ -28,7 +28,7 @@ A binding for [TestNG](http://testng.org/doc/index.html), the popular Java test 
 The JSystem binding exists but it is part of the [JSystem](http://jsystem.org/) project. 
 
 ## Full Documentation
-A complete documentation of how to use the project please refer to our [readthedocs](http://difido.readthedocs.io/en/latest/index.html)
+A complete documentation of how to use the project please refer to the project [wiki](https://github.com/Top-Q/difido-reports/wiki)
 
 ## Support
 Bugs and feature requests are acceptible via GitHub issues
