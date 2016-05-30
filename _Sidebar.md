@@ -1,5 +1,5 @@
 * Overview   
-    * Demo
+    * [Demo](http://top-q.github.io/difido-reports/demo/)
 * Binders
     * [[TestNG|Running-Locally-with-TestNG]] 
     * NUnit
