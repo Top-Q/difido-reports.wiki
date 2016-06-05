@@ -16,6 +16,8 @@ Nevertheless, you may want to change the definitions, for example, if you want t
 
 **Notice:** It's important to mention that the mapping can not be changes once a new index is created. If you want to save the data that is already stored in the Elastic, you will need to create a new index. 
 
+More on dynamic templates can be found in the [Elastic documentation](https://www.elastic.co/guide/en/elasticsearch/reference/current/dynamic-templates.html)
+
 
 
 
