@@ -17,5 +17,5 @@
     * High Level Architecture    
     * [[Server API|Server-API]]
     * [[Developing Plugins|Developing-Plugins]]
-    * [[Changing Elastic Mapping Definitions|Changing-Elastic-Mapping-Definitions]]
+    * [[Elastic Mapping Definitions|Elastic-Mapping-Definitions]]
     
