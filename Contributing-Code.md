@@ -33,6 +33,15 @@ If you are worried about conflicts, you can rebase your branch with master. I us
 > git rebase master
 ~~~~
 
+You may also want to synchronize your forked repository with the original Difido repository. 
+
+~~~~
+> git checkout master
+> git merge upstream/master
+~~~~
+
+More information about syncing repositories can be found on this [GitHub guide](https://help.github.com/articles/syncing-a-fork/). 
+
 ### Merging your branch
 When you are done, commit everything, and test your changes. 
 Now test it again J.
