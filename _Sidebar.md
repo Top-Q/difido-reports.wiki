@@ -18,4 +18,5 @@
     * [[Server API|Server-API]]
     * [[Developing Plugins|Developing-Plugins]]
     * [[Elastic Mapping Definitions|Elastic-Mapping-Definitions]]
+    * [[Contributing Code|Contributing-Code]]
     
