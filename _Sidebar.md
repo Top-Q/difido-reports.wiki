@@ -9,7 +9,7 @@
     * [[Running as Linux Service|Running-as-Linux-Service]]
     * [[Execution Properties|Execution-Properties]]
     * Shared Executions
-    * [[Sending mails|Sending-Mails]]
+    * [[Sending Mails|Sending-Mails]]
     * ElasticSearch and Kibana
     * Backup
 * Developers
