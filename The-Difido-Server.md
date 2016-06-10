@@ -1,5 +1,7 @@
 # The Difido Server
 
+![Difido Server](http://top-q.github.io/difido-reports/images/difido_remote.png)
+
 ## Reports 
 * Real time report display. The HTML reports are visible during run-time from a web interface.
 * Join reports from different machines to a single HTML report. 
