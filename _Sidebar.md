@@ -1,6 +1,6 @@
 * [[Overview|Home]]
     * [Demo](http://top-q.github.io/difido-reports-demo/)
-* Binders
+* [[Binders|Binders]]
     * [[TestNG|Running-Locally-with-TestNG]] 
     * NUnit
     * [[JSystem|Running-Locally-with-JSystem]]
