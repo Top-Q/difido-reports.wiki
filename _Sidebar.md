@@ -4,6 +4,7 @@
     * [[TestNG|Running-Locally-with-TestNG]] 
     * NUnit
     * [[JSystem|Running-Locally-with-JSystem]]
+    * [[Shared Execution Configuration|Shared-Execution-Configuration]]
 * [[The Difido Server|The-Difido-Server]]
     * [[Getting Started|Getting-Started]]
     * [[Running as Linux Service|Running-as-Linux-Service]]
