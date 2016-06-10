@@ -4,9 +4,9 @@
     * [[TestNG|Running-Locally-with-TestNG]] 
     * NUnit
     * [[JSystem|Running-Locally-with-JSystem]]
-    * [[Shared Execution Configuration|Shared-Execution-Configuration]]
 * [[The Difido Server|The-Difido-Server]]
     * [[Getting Started|Getting-Started]]
+    * [[Remote Difido Properties|Remote-Difido-Properties-Explained]]
     * [[Running as Linux Service|Running-as-Linux-Service]]
     * [[Execution Properties|Execution-Properties]]
     * Shared Executions
