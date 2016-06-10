@@ -43,3 +43,5 @@ The remote Difido reporter allows connection to the Difido server
 
 * After restart a new configuration file will be created in the root folder of JSystem with name **remoteDifido.properties**. You can configure the server details directly by editing the file, or, if you find it more convenient, a new tab is also added to JSystem **Remote Difido Properties**. 
 Configure the _host_ and _port_ of the Difido server.
+
+More information about how to configure remote Difido connection can be found in the [[Wiki page|Remote-Difido-Properties-Explained]]
