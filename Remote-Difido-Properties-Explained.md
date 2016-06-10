@@ -1,11 +1,10 @@
-# Shared Execution Configuration
+# Remote Difido Properties Explained
 
-Connecting JSystem with the Difido server can be a powerful solution that can help teams share and organize the various execution results. 
+Connecting with the Difido server can be a powerful solution that can help teams share and organize the various execution results. 
 
 However, there are many options to integrate the systems and setting them can be a bit confusing, especially all the properties that are related to the shared executions.
 
 In this page, I will try to shed some light on the subject. 
-
 
 ## Basic Configuration
 To integrate the two systems, one should configure the basic connection properties. Those property are really self-explanatory. We have the *host* and *port* properties. 
