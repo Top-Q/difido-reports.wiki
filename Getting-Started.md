@@ -6,6 +6,20 @@
 
 ## Folder Structure
 
+~~~~
+Difido server
+├───bin             --> Launching and stopping scripts
+├───config          --> Configuration files 
+├───data            --> Elasticsearch data. Including Kibana data if connected
+├───docRoot         --> Web view
+│   ├───css
+│   ├───images
+│   └───js
+│   └───reports     --> The HTML reports and the metadata
+├───lib             --> Main jar including all the dependencies
+├───log             --> Log files
+└───plugin          --> Plugins folder
+~~~~
 
 ## Running the Server
 [[Download | https://github.com/Top-Q/difido-reports/releases]] and extract the server to your machine 
