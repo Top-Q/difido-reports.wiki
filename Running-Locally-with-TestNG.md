@@ -2,6 +2,7 @@
 
 Difido can use with the TestNG framework to create flexible reports that can be viewed at run-time.
 
+An example for existing TestNG project that make use of the Difido reports can be found [here](https://github.com/Top-Q/difido-reports/tree/master/examples/testng-example)
 
 ## Adding the Difido to the project
 
@@ -23,7 +24,7 @@ The Difido project
 <dependency>
 	<groupId>il.co.topq.difido</groupId>
 	<artifactId>difido-reports-common</artifactId>
-	<version>1.3</version>
+	<version>LATEST</version>
 </dependency>
 ~~~~~
 
