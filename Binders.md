@@ -1,0 +1,1 @@
+![Difido Binders](http://top-q.github.io/difido-reports/images/difido_local.png)
