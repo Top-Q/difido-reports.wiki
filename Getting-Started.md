@@ -1,8 +1,19 @@
 # Getting Started
 
-## Installation Prerequisite
+Launching the server is designed to be as simple as possible. Make sure you have Java 8 installed, [[download | https://github.com/Top-Q/difido-reports/releases]] the server, extract it and run the appropriate laucnhing script from the bin folder according to your operating system.
 
-* Java 8
+You may want to set the server **host** and **port**. You will find those properties on the launching scripts.
+
+### Linux/Mac
+~~~
+> bin/start.sh
+~~~
+
+### Windows
+~~~
+> bin/start.bat
+~~~
+
 
 ## Folder Structure
 
@@ -21,39 +32,6 @@ Difido server
 └───plugin          --> Plugins folder
 ~~~~
 
-## Running the Server
-[[Download | https://github.com/Top-Q/difido-reports/releases]] and extract the server to your machine 
 
-Start the server by running the script file from the bin folder
-
-~~~
-> bin/start.sh
-~~~
-
-
-## Basic Server Configuration
-
-* The server configuration files exist the _config_ folder. Open for edit the _difido_config.properties_ file.
-
-~~~~~
-max.execution.idle.time.in.seconds=60  -   The maximum period of time in seconds in which the server is allowed to be idle before closing the current execution.
-doc.root.folder=docRoot                -    Location of the static HTML files 
-path.data=data/index                   -  Location of the Elasticsearch data
-~~~~~
-
-To configure the port and host of the server
-
-### Windows
-Open for edit the **bin/start.bat** file and set the values of the **-Dserver.address** and the **-Dserver.port** properties
-
-### Linux
-Open for edit the **bin/start.sh* file, search for PORT and HOST variables and set it with your server details.
-
-~~~~~
-readonly PORT=8080
-
-readonly HOST=0.0.0.0
-~~~~~  
-
-
-## Basic Client Configuration
+### Client Configuration
+To configure the client, look at the wiki pages of your selected binder.
