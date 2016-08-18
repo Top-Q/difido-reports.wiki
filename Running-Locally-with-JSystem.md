@@ -33,7 +33,7 @@ The remote Difido reporter allows connection to the Difido server
 * Open JSystem
 * Open _Tools>JSystem Properties_
 * In the _JSystem Properties_ dialog, click on the _Reporter_ tab and open the _reporter.classes_ property
-* Select the jsystem.extenstions.report.difido.RemoterHtmlReporter
+* Select the jsystem.extenstions.report.difido.RemoteHtmlReporter
 * If selected, unselect the LevelHtmlTestReporter
 * Still in the _JSystem Properties_ dialog, click on the _New Features_ tab and open the _add.generic.tabs_ property
 * Select the _jsystem.treeui.genericTabs.RemoteDifidoPropertiesTab_ 
