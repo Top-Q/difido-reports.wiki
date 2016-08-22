@@ -117,3 +117,9 @@ The main object that you can use in your template is called $meta, and it has th
 		private String timestamp;
 
 ~~~~
+
+In order to mark execution active=false immediately, not waiting for the server's timeout, you may trigger 2 rest commands as it is described in this guide API section. 
+
+A quick shell curl command can be sent to achieve that, (replace the relevant $PARAMS):
+
+    curl -X PUT http://reportserver:8585/api/executions/$(curl -H "Content-Type: application/json" -X POST -d '{"description":"$REPORT_DESCRIPTION","executionProperties":{"build":"$BUILD_NUMBER","user":"Jenkins","version":"$VERSION"},"shared":true,"forceNew":false}' http://reportserver:8585/api/executions/)/?active=false 
