@@ -118,7 +118,9 @@ The main object that you can use in your template is called $meta, and it has th
 
 ~~~~
 
-In order to mark execution active=false immediately, not waiting for the server's timeout, you may trigger 2 rest commands as it is described in this guide API section. 
+### End execution before timeout 
+
+In order to mark execution active=false immediately, not waiting for the server's timeout, you may trigger 2 rest calls as it is described in this guide API section. 
 
 A quick shell curl command can be sent to achieve that, (replace the relevant $PARAMS):
 
