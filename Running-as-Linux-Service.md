@@ -83,6 +83,7 @@ readonly DIFIDO_PATH=/home/difido
 
 d_start() {
         cd $DIFIDO_PATH
+        mkdir $DIFIDO_PATH/logs/
         /bin/bash bin/start.sh > $DIFIDO_PATH/logs/run.log &
 }
 
