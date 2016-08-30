@@ -38,3 +38,19 @@ custom.execution.properties=user;env;version
 After relaunching the server, only properties with the specified keys will be added to the executions. 
 
 **Notice:** if the list is empty or if the field does not exist in the configuration file, all properties will be allowed. 
+
+# Main Table header customization
+Add "headers" property under the config directory in the difido_config.propperties
+``````
+<Difido_Home>/config/difido_config.properties
+``````
+example (keep space after each comma)
+``````
+headers=Id, Description, Link, Scenario, Branch, targetVersion, SetupName, Date, Time, # Tests, # Successful, # Warnings, # Failed, Active
+``````
+## Note:
+when the property added all the "default" table headers are overridden
+
+
+
+
