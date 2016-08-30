@@ -119,7 +119,7 @@ sudo chmod +x /etc/init.d/difido
 ``````
 To run difido on startup
 ``````
-chkconfig -add difido
+chkconfig --add difido
 ``````
 to start difido manually
 ``````
