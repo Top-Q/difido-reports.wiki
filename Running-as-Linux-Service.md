@@ -4,6 +4,7 @@ You may want to run the Difido server immediately after system boot. If this is 
 
 First, you will need a script that can start, stop and restart the server. You can copy the _difido_ script that is located in the bin folder in the _Difido server_ assembly. The script should look something like that:
 
+# Debian Init Script
 ~~~~sh
 #!/bin/bash
 # Difido server
