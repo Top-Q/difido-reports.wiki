@@ -222,3 +222,18 @@ URI: /executions/{execution}/details/{uid}/file
 Method: POST
 
 Body: A multipart body with a 'bin' part that stores the binary file
+
+
+## Reports Resource
+
+### Get Execution Reports
+This call is used by the front end to retrieve the data for the execution table
+
+URI: /reports
+
+Method: GET
+
+**Example**
+~~~~
+> curl http://localhost:8080/api/reports
+~~~~
