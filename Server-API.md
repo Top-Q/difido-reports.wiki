@@ -36,14 +36,26 @@ Body:
 5
 ```
 
+**Example**
+~~~~
+> curl --data "{\"description\":\"example\", \"executionProperties\":{\"key0\":\"val0\"},\"shared\":false,\"forceNew\":false}" -H "Content-Type:application/json" http://localhost:8080/api/executions/
+~~~~
+
 ### End Execution
 Setting execution to not active. This will not allow any reports to be added to the executions. This is an irreversible process that 
+
+**Request**
 
 URI: executions/{execution}?active=false
 
 Method: PUT
 
 Content Type: text/plain
+
+**Example**
+~~~~
+> curl -X PUT -H "Content-Type:text/plain" http://localhost:8080/api/executions/49?active=false
+~~~~
 
 ## Machine Resource
 After having the execution id, user should add his own machine to the execution.
