@@ -78,6 +78,7 @@ paste the following
 # Default-Stop: 0 1 6
 # Short-Description: start and stop Difido
 # Description: Difido Server
+# chkconfig: 345 99 01
 ### END INIT INFO
 readonly DIFIDO_PATH=/home/difido
 
