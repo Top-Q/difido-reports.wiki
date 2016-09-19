@@ -41,6 +41,12 @@ public class MyAwesomePlugin implements ExecutionPlugin {
 	public void onExecutionEnded(ExecutionMetadata metadata) {
 		//TODO: Do something cool with it.
 	}
+        
+        public void execute(String params) {
+               //TODO: Do something cool with it.
+        }
+
+
 
 }
 ~~~~
