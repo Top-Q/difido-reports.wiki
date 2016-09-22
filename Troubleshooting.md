@@ -1,4 +1,6 @@
-## Slow server start up
+# Troubleshooting
+
+## Q: It takes too much time for the server to launch
 
 If you encounter slow server startup on linux environment, it may be caused due to the method linux uses to generate random keys, more information can be found [here](https://confluence.atlassian.com/crowdkb/crowd-startup-takes-an-extremely-long-time-on-linux-762872528.html).
 
