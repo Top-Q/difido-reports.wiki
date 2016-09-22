@@ -29,7 +29,7 @@ After creating your project, add the Difido server artifact as a dependency in y
 ~~~~
 
 ### Plugin Implementation
-Currently there is only a single plugin interface, the **ExecutionPlugin** interface. Implementing this interface will allow you to receive event at the end of each execution.
+Currently there is only a single plugin interface, the **ExecutionPlugin** interface. Implementing this interface will allow you to receive event at the end of each execution and when triggered manually from the web interface.
 
 ~~~~ Java
 public class MyAwesomePlugin implements ExecutionPlugin {
