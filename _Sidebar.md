@@ -12,7 +12,6 @@
     * Shared Executions
     * [[Sending Mails|Sending-Mails]]
     * ElasticSearch and Kibana
-    * Backup
     * [[Troubleshooting|Troubleshooting]]
 * Developers
     * [[Building the Server|Building-the-server-from-sources]]
