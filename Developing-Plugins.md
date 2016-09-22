@@ -42,7 +42,7 @@ public class MyAwesomePlugin implements ExecutionPlugin {
 		//TODO: Do something cool with it.
 	}
         
-	public void execute(String params) {
+	public void execute(List<ExecutionMetadata> metadataList, String params);
 		//TODO: Do something cool with it.
 	}
 
