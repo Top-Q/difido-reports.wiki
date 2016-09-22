@@ -166,6 +166,8 @@ Body:
 
 This service is used to add and update a single test details. That means, attributes like the test name, description and uid, the test properties and parameters and the report elements that describes the steps that were performed during the test.
 
+**Request**
+
 URI: /executions/{execution}/details
 
 Method: POST
@@ -217,6 +219,8 @@ Body:
 ### Add File to Test
 This service is used to add attachments to tests. The attachments can be images, text or binary files. 
 
+**Request**
+
 URI: /executions/{execution}/details/{uid}/file
 
 Method: POST
@@ -229,6 +233,8 @@ Body: A multipart body with a 'bin' part that stores the binary file
 ### Get Execution Reports
 This call is used by the front end to retrieve the data for the execution table
 
+**Request**
+
 URI: /reports
 
 Method: GET
@@ -236,4 +242,41 @@ Method: GET
 **Example**
 ~~~~
 > curl http://localhost:8080/api/reports
+~~~~
+
+## Plugin Resource
+
+### Get Plugins
+This call is used by the front end to get the name of all the plugins that are configured in the server
+
+**Request**
+
+URI: /plugins
+
+Method: GET
+
+**Response**
+
+Body:
+
+["DefaultMailPlugin"]
+
+**Example**
+~~~~
+> curl http://localhost:8080/api/plugins
+~~~~
+
+### Execute Plugin
+This call is used by the front end to execute a single plugin on one ore more executions
+
+URI: /plugins/{plugin}
+
+Method: POST
+
+Query Param: plugin, executions, params
+
+**Example**
+
+~~~~
+> curl -X POST "http://localhost:8080/api/plugins/defaultMailPlugin?params=foo.bar@gmail.com&executions=3&executions=7"
 ~~~~
