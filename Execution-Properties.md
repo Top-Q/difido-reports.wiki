@@ -48,7 +48,7 @@ Add "execution.table.headers" property under the config directory in the **difid
 ``````
 execution.table.headers=Scenario;Branch;targetVersion;SetupName;Date;Time;# Tests;# Successful;# Warnings;# Failed;Active
 ``````
-## Note:
+**Note:**
 There is not need to add the *id* and *description* headers. Those headers will always be added to the table.
 
 
