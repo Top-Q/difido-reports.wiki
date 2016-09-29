@@ -40,16 +40,16 @@ After relaunching the server, only properties with the specified keys will be ad
 **Notice:** if the list is empty or if the field does not exist in the configuration file, all properties will be allowed. 
 
 # Main Table header customization
-Add "headers" property under the config directory in the difido_config.propperties
+Add "execution.table.headers" property under the config directory in the **difido_config.properties**
 ``````
 <Difido_Home>/config/difido_config.properties
 ``````
-example (keep space after each comma)
+**example**
 ``````
-headers=Id, Description, Link, Scenario, Branch, targetVersion, SetupName, Date, Time, # Tests, # Successful, # Warnings, # Failed, Active
+execution.table.headers=Scenario;Branch;targetVersion;SetupName;Date;Time;# Tests;# Successful;# Warnings;# Failed;Active
 ``````
 ## Note:
-when the property added all the "default" table headers are overridden
+There is not need to add the *id* and *description* headers. Those headers will always be added to the table.
 
 
 
