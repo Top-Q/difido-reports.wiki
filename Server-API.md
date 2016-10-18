@@ -58,9 +58,48 @@ Content Type: text/plain
 ~~~~
 
 ## Machine Resource
-After having the execution id, user should add his own machine to the execution.
+
+### Get Machines
+
+To get all the machines in execution
+
+**Request**
+
+URI: executions/{execution}/machines
+
+Method: GET
+
+**Response**
+Json with all the machines in the execution
+
+**Example**
+~~~~
+> curl http://localhost:8080/api/executions/49/machines
+~~~~
+
+### Get Machine
+
+Get a single machine from the execution
+
+**Request**
+
+URI: executions/{execution}/machines/{machine}
+
+Method: GET
+
+**Response**
+Json that represents the machine in the execution
+
+**Example**
+~~~~
+> curl http://localhost:8080/api/executions/49/machines/0
+~~~~
+
+
 
 ### Add Machine
+
+To add machine to the execution
 
 **Request**
 
