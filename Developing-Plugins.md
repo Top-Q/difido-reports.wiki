@@ -24,7 +24,7 @@ After creating your project, add the Difido server artifact as a dependency in y
 	<dependency>
 		<groupId>il.co.topq.report</groupId>
 		<artifactId>difido-server</artifactId>
-		<version>2.0.03-SNAPSHOT</version>
+		<version>2.0.05</version>
 	</dependency>
 ~~~~
 
