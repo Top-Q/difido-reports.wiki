@@ -21,6 +21,17 @@ You can create the project with any Java build tool or even create it as simple 
 After creating your project, add the Difido server artifact as a dependency in your POM file
 
 ~~~~ XML
+	<repositories>
+		<repository>
+			<id>topq</id>
+			<url>http://maven.top-q.co.il/content/groups/public</url>
+		</repository>
+	</repositories>
+.
+.
+.
+.
+.
 	<dependency>
 		<groupId>il.co.topq.report</groupId>
 		<artifactId>difido-server</artifactId>
