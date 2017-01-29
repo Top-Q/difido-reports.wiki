@@ -23,7 +23,7 @@ The Difido project
 ~~~~~ XML
 <dependency>
 	<groupId>il.co.topq.difido</groupId>
-	<artifactId>difido-reports-common</artifactId>
+	<artifactId>difido-testng</artifactId>
 	<version>LATEST</version>
 </dependency>
 ~~~~~
