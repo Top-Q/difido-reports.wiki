@@ -319,3 +319,22 @@ Query Param: plugin, executions, params
 ~~~~
 > curl -X POST "http://localhost:8080/api/plugins/defaultMailPlugin?params=foo.bar@gmail.com&executions=3&executions=7"
 ~~~~
+
+## Elastic Resource
+
+### Search
+This call can be used for sending queries directly to the Elasticsearch server.
+
+**Request**
+
+URI: api/elastic/{index}/{doc}
+
+Method: Post
+
+Content Type: application/json
+
+**Example**
+
+~~~~
+> curl -X POST -H "Content-Type:application/json" --data "{\"query\": { \"match_all\": {} }}" "http://localhost:8080/api/elastic/report/test"
+~~~~
