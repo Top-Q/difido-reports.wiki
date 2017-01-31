@@ -35,9 +35,24 @@ You can connect directly to Kibana by browsing to `http://<kibana host>:5601'.
 
 A full explanation of the Kibana is out of the scope of this documentation, but I will just go over few of the most basic and important features.
 
+**Discover**
+The default page is the discover page. In this page you can see all the tests that were executed. If you don't see anything, make sure that the time range in the top right corner is wide enough.
+Each row in the discover page represents a singe test. You can open it and see it a json structure.
 
+**Dashboard**
+Click on the dashboard item in the navigation bar. To see the example dashboard, click on the **Load saved dashboards** icon and select the **Main** dashboard.
+
+In this dashboard you will see different visualizations of you executed tests.
+
+**Visualize**
+Click on the visualize item in the navigation bar to see the various options you have to create your own, customized visualizations.
 
 #### Connecting from Difido
+
+You can also access the Kibana directly from the Difido server navigation bar. Since the Kibana is not embedded in the Difido server, you will need to configure the Kibana location in the Difido [[configuration file|Server-Configuration]].
+
+Open the server configuration file and set the **kibana.url** property. Restart the server. Now the Kibana is accessible from the Difido navigation bar.
+
 
 
 
