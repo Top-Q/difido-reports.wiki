@@ -1,4 +1,4 @@
-# Remote Difido Properties Explained (remoteDifido.properties)
+# Client Configuration (remoteDifido.properties)
 
 Connecting with the Difido server can be a powerful solution that can help teams share and organize the various execution results. 
 
