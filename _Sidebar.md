@@ -7,11 +7,11 @@
 * [[The Difido Server|The-Difido-Server]]
     * [[Getting Started|Getting-Started]]
     * [[Remote Difido Properties|Remote-Difido-Properties-Explained]]
-    * [[Running as Linux Service|Running-as-Linux-Service]]
     * [[Execution Properties|Execution-Properties]]
     * Shared Executions
     * [[Sending Mails|Sending-Mails]]
     * ElasticSearch and Kibana
+    * [[Running as Linux Service|Running-as-Linux-Service]]
     * [[Troubleshooting|Troubleshooting]]
 * Developers
     * [[Building the Server|Building-the-server-from-sources]]
