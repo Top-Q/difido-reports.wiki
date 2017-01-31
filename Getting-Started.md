@@ -34,4 +34,4 @@ Difido server
 
 
 ### Client Configuration
-To configure the client, look at the wiki pages of your selected binder.
+To configure the client, look at the wiki pages of your selected binder and at the [[client configuration|Client-Configuration]] section.
