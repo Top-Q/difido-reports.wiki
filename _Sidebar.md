@@ -6,7 +6,7 @@
     * [[JSystem|Running-Locally-with-JSystem]]
 * [[The Difido Server|The-Difido-Server]]
     * [[Getting Started|Getting-Started]]
-    * [[Remote Difido Properties|Remote-Difido-Properties-Explained]]
+    * [[Client Configuration|Client-Configuration]]
     * [[Execution Properties|Execution-Properties]]
     * Shared Executions
     * [[Sending Mails|Sending-Mails]]
