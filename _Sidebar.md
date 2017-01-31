@@ -11,7 +11,7 @@
     * [[Execution Properties|Execution-Properties]]
     * Shared Executions
     * [[Sending Mails|Sending-Mails]]
-    * ElasticSearch and Kibana
+    * [[ElasticSearch and Kibana|ElasticSearch-and-Kibana]]
     * [[Running as Linux Service|Running-as-Linux-Service]]
     * [[Troubleshooting|Troubleshooting]]
 * Developers
