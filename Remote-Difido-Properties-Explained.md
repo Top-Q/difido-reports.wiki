@@ -2,7 +2,7 @@
 
 Connecting with the Difido server can be a powerful solution that can help teams share and organize the various execution results. 
 
-The **remoteDifido.properties** is a configuration file that is created in all the binders that can connect to the server. 
+The **remoteDifido.properties** is a configuration file that is created in all the binders that can connect to the server, in most cases, at the root of the project. 
 The file includes many options to integrate the systems and setting them can be a bit confusing, especially all the properties that are related to the shared executions.
 
 In this page, I will try to shed some light on the subject. 
