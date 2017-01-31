@@ -79,5 +79,5 @@ When the server is up and running, continue by configuring your project with the
 Open the file, locate the *port* and *host* properties and configure them according to the server address.
 If you can't find the **remoteDifido.properties** file, run one of your tests and the file will be created automatically. 
 
-For more information on the different properties in the file pleases refer to the [[remote Difido properties|Remote-Difido-Properties-Explained]] section.
+For more information on the different properties in the file pleases refer to the [[client configuration|Client-Configuration]] section.
 
