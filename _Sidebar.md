@@ -7,6 +7,7 @@
 * [[The Difido Server|The-Difido-Server]]
     * [[Getting Started|Getting-Started]]
     * [[Client Configuration|Client-Configuration]]
+    * [[Server Configuration|Server-Configuration]]
     * [[Execution Properties|Execution-Properties]]
     * Shared Executions
     * [[Sending Mails|Sending-Mails]]
