@@ -9,6 +9,14 @@ You may want to set the server **host** and **port**. You will find those proper
 > bin/start.sh
 ~~~
 
+If you are connecting to the machine via SSH and you don't want the server to close when you end the SSH session, you can use the **nohup** command.
+
+~~~
+> nohup bin/start.sh &
+~~~
+
+You can also install the server as a service by following the instructions in the [[running as Linux service|Running-as-Linux-Service]] section.
+
 ### Windows
 ~~~
 > bin/start.bat
