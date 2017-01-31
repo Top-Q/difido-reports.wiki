@@ -69,3 +69,15 @@ For more examples, please refer to the [TestNG example project](https://github.c
 
 ## Output
 When running from an IDE the reports are generated in *<project root>/test-output/difido/current*. When running directly from Maven the reports a generated in the *target/difido/current* folder
+
+## Running with the Difido Server
+
+The HTML results can be send to the Difido server. This will allow you to view and manage the results from all the executions in your lab.
+To download and install instructions follow the [[server getting started|Getting-Started]] page. 
+
+When the server is up and running, continue by configuring your project with the server host, port and other properties. The configuration file in the TestNG binder in located at the root of your project and it is called **remoteDifido.properties**.
+Open the file, locate the *port* and *host* properties and configure them according to the server address.
+If you can't find the **remoteDifido.properties** file, run one of your tests and the file will be created automatically. 
+
+For more information on the different properties in the file pleases refer to the [[remote Difido properties|Remote-Difido-Properties-Explained]] section.
+
