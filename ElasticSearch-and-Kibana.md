@@ -19,10 +19,28 @@ To query the data, you can use the REST API that is exposed by the Difido server
 
 A nice way to visualize the data is to use the [[Kibana|https://www.elastic.co/products/kibana]] project. Kibana allows you to easily create different data visualizations, like pie charts and graphs and to combine them to dashboards. The server comes with predefined dashboard that you can use an example.
 
-### Usage
+### Installation
+
 Unlike the Elastic, the Kibana is not embedded in the Difido server and you will need to download it. 
 
-**Notice:**: Difido is using an old version of Elastic, so you can not use the latest version of Kiana.
+**Notice:**: Difido is using an old version of Elastic, so you can not use the latest version of Kiana. The latest version that supported is [4.5.4](https://www.elastic.co/downloads/past-releases/kibana-4-5-4).
+
+If Kibana is installed at the same machine of the Difido server, it will discover it automatically. If not, open the **<kibana root>/config/kibana.yml** and set the **elasticsearch.url** with the correct location of the server. You can now launch Kibana by executing the **<kibana root>/bin/kibana** file.
+
+### Usage
+
+#### Connecting directly
+
+You can connect directly to Kibana by browsing to `http://<kibana host>:5601'.
+
+A full explanation of the Kibana is out of the scope of this documentation, but I will just go over few of the most basic and important features.
+
+
+
+#### Connecting from Difido
+
+
+
 
 
 
