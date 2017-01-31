@@ -1,4 +1,4 @@
-# Remote Difido Properties Explained
+# Remote Difido Properties Explained (remoteDifido.properties)
 
 Connecting with the Difido server can be a powerful solution that can help teams share and organize the various execution results. 
 
@@ -11,6 +11,22 @@ In this page, I will try to shed some light on the subject.
 To integrate the two systems, one should configure the basic connection properties. Those property are really self-explanatory. We have the *host* and *port* properties. 
 
 You can also decide to disable the integrations by setting the *enable* property to *false*
+
+## Execution Description and Properties
+
+### execution.description
+The execution description will be added to the execution and will be displayed in the execution list table. If the description is not set, a generic name that includes the execution id, e.g. *exec_42*, will be assigned.
+
+### execution.properties
+You can also add an open list of key value pairs (properties), to each execution. You can later search and sort your various executions using those properties. 
+
+The list is semicolon separated and can look something like this:
+
+~~~
+version=6.1.02;build=6546;user=Mocky
+~~~
+
+The properties will be displayed in the execution list unless the The server administrator decided to add properties filters.
 
 ## Shared Executions
 
@@ -52,20 +68,6 @@ use.shared.execution=true
 Now, as long as there is an execution with this id and it is configured to be shared and it is in an active state, all reports will be appended to it, no matter how many active and shared executions exists in the server.
 
 
-## Execution Description and Properties
 
-### execution.description
-The execution description will be added to the execution and will be displayed in the execution list table. If the description is not set, a generic name that includes the execution id, e.g. *exec_42*, will be assigned.
-
-### execution.properties
-You can also add an open list of key value pairs (properties), to each execution. You can later search and sort your various executions using those properties. 
-
-The list is semicolon separated and can look something like this:
-
-~~~
-version=6.1.02;build=6546;user=Mocky
-~~~
-
-The properties will be displayed in the execution list unless the The server administrator decided to add properties filters.
 
 
