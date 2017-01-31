@@ -57,7 +57,7 @@ Here are some usage examples:
 		report.addTestProperty("User", "Itai");
 		report.addRunProperty("Build", "1.0.12");
 		report.addImage(new File("screenshot.png"), "My screenshot");
-		report.addImage(new File("system.log"), "System log file");
+		report.addFile(new File("system.log"), "System log file");
 		report.startLevel("Messages will be hidden in this level");
 		report.log("Message 1 in toggle");
 		report.log("Message 2 in toggle");
