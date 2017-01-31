@@ -10,3 +10,13 @@ If you encounter slow server startup on linux environment, it may be caused due 
 2. Find the line: securerandom.source=file:/dev/random .
 3. Change it to read: securerandom.source=file:/dev/urandom.
 4. restart the server.
+
+## Q: I need to refresh the HTML reports a few times before I see the data.
+
+You may use a VM or an NFS with slow IO. To prove that is it the case, download the [this jar](res/test.jar) file, copy it to the Difido folder and launch it by running:
+
+````
+java -jar test.jar
+````
+
+If any of the calls takes longer then 50 ms, then you have a slow IO storage.
