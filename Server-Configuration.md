@@ -1,6 +1,7 @@
 # Server Configuration
 
 Some of the attributes of the server can be configured via the server configuration file. The configuration settings are read only when the server launches, so any change require server restart.
+The configuration file is located in **<server root>/cfg/difido_config.properties**
 
 #### max.execution.idle.time.in.seconds
 
@@ -16,5 +17,16 @@ HTML reports can take a lot of storage. You can set the *days.to.keep.html.repor
 **Notice:** You can set execution as *locked* from the HTML view and prevent deletion.
 
 #### custom.execution.properties
+Binders can send to the server execution properties (sometimes called run properties). The properties are added to the HTML report but they are also displayed as columns in the server execution table. 
+You may want to filter the properties and not allow any user to add properties that will make the execution table too long. In this property, you can specify which properties the server should accept. 
+If none were set, the server will display all the properties.
+
+#### execution.table.headers
+Another way to control the execution table is to specify the exact columns that you wish to see in the table. The order on which you specify the columns, is also the order that used for displaying the table.
+
+#### plugin.classes
+You can implement and add plugins to the server. More information on the plugins can be found in the [[developing plugins|Developing-Plugins]] section.
+
+
 
 
