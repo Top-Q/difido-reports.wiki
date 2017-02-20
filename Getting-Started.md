@@ -24,7 +24,7 @@ You can also install the server as a service by following the instructions in th
 
 ## Elasticsearch Installation
 
-**Note** From version 5.x Elasticseach does not support embedding the server in other applications. As a result, from Difido 2.1.xx, users need to install the Elasticsearch separately. 
+**Note:** From version 5.x Elasticseach does not support embedding the server in other applications. As a result, from Difido 2.1.xx, users need to install the Elasticsearch separately. 
 
 While using Elasticsearch with Difido is not mandatory, this is highly recommended since it will allow better understanding of the test execution history. 
 
