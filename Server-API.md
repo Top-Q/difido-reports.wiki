@@ -338,3 +338,25 @@ Content Type: application/json
 ~~~~
 > curl -X POST -H "Content-Type:application/json" --data "{\"query\": { \"match_all\": {} }}" "http://localhost:8080/api/elastic/report/test"
 ~~~~
+
+### Example for Adding report link in Jenkins 
+### (using bash + groovy)
+~~~~
+import groovy.json.JsonSlurper
+//Getting all reports
+String string = new URL("http://172.22.146.32:8080/api/reports/").getText()
+//Desciption created by the job - should be unique
+String desc =  manager.envVars["Platform"] + "_" +  manager.envVars["BUILD_NUMBER"]
+//All tests are in json/data
+def json = new JsonSlurper().parseText(string).data
+//finding test with matching description, than grabing the link property of that test
+def linkString = json.find { it.Description == desc }?.Link
+//Adding a badge link
+manager.addBadge("info.gif", "Report", "http://<reporterIP>:8080/" + linkString)
+~~~~
+in the Jenkins job that runs the test, change the file remoteDifido.properties file so it will contain a unique number, like the build number (example is linux bash script)
+~~~~
+#Creating a unique description for execution
+sed -i.bak "s/execution.description=Local_Automation_Run/execution.description=${Platform}_${BUILD_NUMBER}/g" tests/remoteDifido.properties
+sed -i.bak "s/enabled=false/enabled=true/g" tests/remoteDifido.properties
+~~~~
