@@ -27,6 +27,14 @@ Another way to control the execution table is to specify the exact columns that 
 #### plugin.classes
 You can implement and add plugins to the server. More information on the plugins can be found in the [[developing plugins|Developing-Plugins]] section.
 
+#### external.links
+You can use the Difido server as a portal for all of your automation peripheral systems. For example, Jenkins or your Wiki.
+In the *external.links* property you can set a list of addresses and names of the system. This links will be added to the navigation bar of the Difido web view.
 
+For example:
+
+```
+external.links=Jenkins=http://192.168.12.230;Wiki=http://192.168.12.145
+```
 
 
