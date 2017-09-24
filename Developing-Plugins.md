@@ -109,7 +109,7 @@ plugin.classes=my.plugin.package.MyAwesomePlugin
 
 ## Mail Plugin
 The Difido server is using the plugin mechanism for sending mails at the end of the execution. Understanding the mechanism allows you to easily change the content of the emails that are sent. 
-To to that, all you need to do is to extend the **DefaultMailPlugin** and override the appropriate *private* methods, and add your plugin to the server as explained in the previous sections.
+To to that, all you need to do is to extend the **DefaultMailPlugin** and override the appropriate *protected* methods, and add your plugin to the server as explained in the previous sections.
 
 ~~~~ Java
 public class MyMailPlugin extends DefaultMailPlugin {
@@ -126,6 +126,47 @@ public class MyMailPlugin extends DefaultMailPlugin {
 }
 
 ~~~~
+
+For example, let's say that you want to read the mail recipients list from the execution properties instead from the server configuration file. 
+
+```Java
+/**
+ * Mail plugin that allows setting the mail recipients list from the client
+ *
+ */
+public class DynamicRecipientsMailPlugin extends DefaultMailPlugin {
+
+	/**
+	 * In case the 'to' was defined as one of the execution properties, it will be
+	 * used as the mail addresses recipients. If not, it will roll back to the
+	 * addresses defined in the server configuration file. <br>
+	 * To use the plugin, add execution properties with name 'To' and comma
+	 * separated list of mail recipients. <br>
+	 * <br>
+	 * For example:<br>
+	 * execution.properties=To=coluyo@zipcad.com,lewoj@taphear.com <br>
+	 * 
+	 */
+	@Override
+	protected String getToAddress() {		
+                final String to = getMetadata().getProperties().get("To");
+		if (StringUtils.isEmpty(to)) {
+			return Configuration.INSTANCE.readString(ConfigProps.MAIL_TO_ADDRESS);
+		}
+		return to.replace(',', ';');
+	}
+
+	/**
+	 * The name of the plugin. Mostly for logging.
+	 */
+	@Override
+	public String getName() {
+		return "DynamicRecipientsMailPlugin";
+	}
+
+}
+
+```
 
 ## Plugin Lifecycle
 Remember that at every event a new instance of your plugin is created and destroyed immediately after. If you want to save any state you will need to save it externally, e.g. file.
