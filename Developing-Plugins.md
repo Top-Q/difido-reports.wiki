@@ -36,8 +36,44 @@ After creating your project, add the Difido server artifact as a dependency in y
 		<groupId>il.co.topq.report</groupId>
 		<artifactId>difido-server</artifactId>
 		<version>2.2.00</version>
+                <scope>provided</scope>
 	</dependency>
 ~~~~
+
+Example POM:
+
+```XML
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+	<groupId>my.company</groupId>
+	<artifactId>awesome-mail-plugin</artifactId>
+	<version>0.0.1-SNAPSHOT</version>
+	<properties>
+		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+		<difido.version>2.2.00</difido.version>
+		<maven.compiler.source>1.8</maven.compiler.source>
+		<maven.compiler.target>1.8</maven.compiler.target>
+	</properties>
+
+	<repositories>
+		<repository>
+			<id>topq</id>
+			<url>http://maven.top-q.co.il/content/groups/public</url>
+		</repository>
+	</repositories>
+	<dependencies>
+		<dependency>
+			<groupId>il.co.topq.report</groupId>
+			<artifactId>difido-server</artifactId>
+			<version>${difido.version}</version>
+			<scope>provided</scope>
+		</dependency>
+	</dependencies>
+
+</project>
+
+```
 
 ### Plugin Implementation
 Currently there is only a single plugin interface, the **ExecutionPlugin** interface. Implementing this interface will allow you to receive event at the end of each execution and when triggered manually from the web interface.
