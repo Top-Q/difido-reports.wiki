@@ -7,7 +7,7 @@ The project includes three parts.
 
 * Binders for various frameworks, like TestNG, NUnit, JSystem and others. The binder generates real time, local HTML report. 
 * Server that allows you to see all the reports from one central location. The reports are shown in real time so you can see the status of all your tests in the whole lab without waiting for the executions to end.
-* Embedded [Elasticsearch](https://www.elastic.co/) server in the Difido server. There is no need to any additional installation. All the data is stored in the Elasticsearch engine and you can use [Kibana](https://www.elastic.co/products/kibana) or any other tool to get important BI on your executions history. 
+* Embedded [Elasticsearch](https://www.elastic.co/) server in the Difido server. There is no need for any additional installation. All the data is stored in the Elasticsearch engine and you can use [Kibana](https://www.elastic.co/products/kibana) or any other tool to get important BI on your executions history. 
 
 ## The HTML Report
 
@@ -31,7 +31,7 @@ You can easily embed in the report different kind of elements like:
 ![execution tree](http://top-q.github.io/difido-reports/images/execution_tree.png)
 
 ### Execution Table
-Another view of the tests can be achieved from the **Execution Table**. In this view the tests are organized in a table which is allows you to sort the tests and search by different terms. 
+Another view of the tests can be achieved from the **Execution Table**. In this view the tests are organized in a table which allows you to sort the tests and search by different terms. 
 
 ![execution table](http://top-q.github.io/difido-reports/images/execution_table.png)
 
@@ -41,8 +41,8 @@ Another view of the tests can be achieved from the **Execution Table**. In this 
 The main features of the server are:
 * Real time - No longer long waits for the end of the test execution to view the reports. The reports are generated on the fly.
 * One central location for all the HTML reports with a web interface that allows searching and sorting the different executions
-* Allows creating a single HTML report for number of machines running different executions. 
-* Creating easy to use JSONS from the test results and stores in an embedded Elasticsearch database. 
+* Allows creating a single HTML report for multiple machines running different executions. 
+* Creates easy to use JSONs from the test results and stores them in an embedded Elasticsearch database. 
 
 ![server](http://top-q.github.io/difido-reports/images/server.png)
 
