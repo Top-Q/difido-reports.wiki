@@ -13,4 +13,4 @@
 ````
 > mvn clean install
 ````
-* If the build went successfully, the server will be in the _target_ folder of the _difido-report-server_ folder. 
+* If the build went successfully, the server will be in the _target_ folder of the _difido-server_ folder. 
