@@ -216,18 +216,7 @@ Content type: application/json
 Body:
 ~~~~json
 {
-   "name":"reporterWithLinkToTest",
    "uid":"431438075599-2",
-   "description":"This test demonstrates how to use the package list feature which was",
-   "timestamp":"2015/07/28 at 12:27:08",
-   "duration":0,
-   "parameters":null,
-   "properties":{
-      "Test Documentation":"This test demonstrates how to use the package list feature which was",
-      "Class":"com.aqua.services.reporter.ReporterTest",
-      "Breadcrumb":"regression-->sub02-->ReporterTest.reporterWithLinkToTest",
-      "Class Documentation":"Demonstrates reporter capabilities. Issues that are covered:"
-   },
    "reportElements":[      
       {
          "title":"Start time: Tue Jul 28 12:45:54 IDT 2015",
