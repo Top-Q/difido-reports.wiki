@@ -37,11 +37,13 @@ mail.cc.address=otherdestination@gmail.com
 
 **IMPORTANT:** You will probably also need to change your Gmail settings and to [allow access for less secure apps](https://www.google.com/settings/security/lesssecureapps).
 
-## Changing the mail subject
+## Customizing the mail
+
+### Changing the Mail Subject
 
 You can change the mail subject to better suite your needs. The template file *mail_subject.vm* is kept in the *configuration* folder.
 The template is written with the [Velocity](http://velocity.apache.org/engine/1.7/user-guide.html#velocity-template-language-vtl-an-introduction) template language, so you can easily add different conditions that will affect the text of the subject.
-Metadata object that describes the execution that was just ended is injected to the template. For more information on the date that is available in the object please refer to the [Execution Metadata Object](https://github.com/Top-Q/difido-reports/wiki/Sending-Mails#Execution-Metadata-Object) section
+Metadata object that describes the execution that was just ended is injected to the template. For more information on the date that is available in the object please refer to the [Execution Metadata Object](https://github.com/Top-Q/difido-reports/wiki/Sending-Mails#execution-metadata-object) section
 
 For example, a template that will change the text of the subject according to the number of failed tests would look something like this:
 
@@ -56,11 +58,11 @@ For example, a template that will change the text of the subject according to th
 
 ```
 
-## Changing the mail body
+### Changing the Mail Body
 
 You can also change the template of the mail body. The template file *mail_body.vm* is kept in the *configuration* folder.
 The template is written with the [Velocity](http://velocity.apache.org/engine/1.7/user-guide.html#velocity-template-language-vtl-an-introduction) template language, so you can use all the power of it for creating more interesting messages.
-Metadata object that describes the execution that was just ended is injected to the template. For more information on the date that is available in the object please refer to the [Execution Metadata Object](https://github.com/Top-Q/difido-reports/wiki/Sending-Mails#Execution-Metadata-Object) section
+Metadata object that describes the execution that was just ended is injected to the template. For more information on the date that is available in the object please refer to the [Execution Metadata Object](https://github.com/Top-Q/difido-reports/wiki/Sending-Mails#execution-metadata-object) section
 
 
 ### Execution Metadata Object
