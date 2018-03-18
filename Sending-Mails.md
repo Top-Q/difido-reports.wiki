@@ -71,11 +71,15 @@ Both mail and subject templates are injected with the $meta object. The object c
 
 ````
 id : Decimal - The id of the execution
+description : String - The description of the execution as described by the user
+comment : String - A comment for the execution
+properties : Map - Free list of properties that can be specified by the user
+duration : Decimal - The duration of the execution 
 folderName : String - The name of the folder in the file system that holds the report file. E.G. execution_2015_04_14__22_15_38_84
 uri : String - he uri of the index file of the execution report. E.G. reports/execution_2015_04_14__22_15_38_84/index.html
 date : String - The date in which the execution was created in. E.G 16/10/2016
-Time : String - The time in which the execution was created in. E.G 12:32:11:23
-Active : Boolean - Is the execution is currently active or is it already finished
+time : String - The time in which the execution was created in. E.G 12:32:11:23
+active : Boolean - Is the execution is currently active or is it already finished
 lastAccessedTime : Decimal - The last time in absolute nanoseconds that this execution was changed
 numOfTests : Decimal - Overall number of tests in the execution
 numOfSuccessfulTests : Decimal - Number of successful tests in the execution
@@ -83,5 +87,6 @@ numOfFailedTests : Decimal - Number of failed tests in the execution
 numOfTestsWithWarnings : Decimal - Number of tests with warnings in the execution
 numOfMachines : Decimal - Number of machines that were reported to this execution
 timestamp : String - The date and time in which the execution has started in. E.G. 2015/05/12 18:17:49
+
 
 ````
