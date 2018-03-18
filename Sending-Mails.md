@@ -40,7 +40,7 @@ mail.cc.address=otherdestination@gmail.com
 ## Changing the mail body
 
 You can also change the template of the mail body. The template file *mail.vm* is kept in the *configuration* folder.
-The server is using [Velocity](https://velocity.apache.org/) as the template language, so you can use all the power of it for creating more interesting messages.
+The server is using [Velocity](http://velocity.apache.org/engine/1.7/user-guide.html#velocity-template-language-vtl-an-introduction) as the template language, so you can use all the power of it for creating more interesting messages.
 The main object that you can use in your template is called $meta, and it has the following members:
 
 ~~~~java
