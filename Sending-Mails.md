@@ -77,11 +77,11 @@ date : String - The date in which the execution was created in. E.G 16/10/2016
 Time : String - The time in which the execution was created in. E.G 12:32:11:23
 Active : Boolean - Is the execution is currently active or is it already finished
 lastAccessedTime : Decimal - The last time in absolute nanoseconds that this execution was changed
-numOfTests - Decimal : Overall number of tests in the execution
-numOfSuccessfulTests - Decimal : Number of successful tests in the execution
-numOfFailedTests - Decimal : Number of failed tests in the execution
-numOfTestsWithWarnings - Decimal : Number of tests with warnings in the execution
-numOfMachines - Decimal : Number of machines that were reported to this execution
-timestamp - String : The date and time in which the execution has started in. E.G. 2015/05/12 18:17:49
+numOfTests : Decimal - Overall number of tests in the execution
+numOfSuccessfulTests : Decimal - Number of successful tests in the execution
+numOfFailedTests : Decimal - Number of failed tests in the execution
+numOfTestsWithWarnings : Decimal - Number of tests with warnings in the execution
+numOfMachines : Decimal - Number of machines that were reported to this execution
+timestamp : String - The date and time in which the execution has started in. E.G. 2015/05/12 18:17:49
 
 ````
