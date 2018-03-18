@@ -86,3 +86,6 @@ numOfTestsWithWarnings : Decimal - Number of tests with warnings in the executio
 numOfMachines : Decimal - Number of machines that were reported to this execution
 timestamp : String - The date and time in which the execution has started in. E.G. 2015/05/12 18:17:49
 ````
+## Advanced Mail Customization
+
+For more advanced customization, please refer to the [Developing Plugins](https://github.com/Top-Q/difido-reports/wiki/Developing-Plugins) page.
