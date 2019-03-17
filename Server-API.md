@@ -57,6 +57,26 @@ Content Type: text/plain
 > curl -X PUT -H "Content-Type:text/plain" http://localhost:8080/api/executions/49?active=false
 ~~~~
 
+### Delete Execution
+
+Deleting execution completely from the server. This will not delete executions that are still active.
+By default this will also delete the execution from the Elastic
+
+**Request**
+
+URI: executions/{execution}?fromElastic=false
+
+Method: DELETE
+
+Content Type: text/plain
+
+**Example**
+~~~~
+> curl -X DELETE -H "Content-Type:text/plain" http://localhost:8080/api/executions/49?fromElastic=false
+
+~~~~
+
+
 ## Machine Resource
 
 ### Get Machines
