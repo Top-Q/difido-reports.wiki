@@ -38,7 +38,7 @@ Body:
 
 **Example**
 ~~~~
-> curl --data "{\"description\":\"example\", \"executionProperties\":{\"key0\":\"val0\"},\"shared\":false,\"forceNew\":false}" -H "Content-Type:application/json" http://localhost:8080/api/executions/
+> curl -X POST --data "{\"description\":\"example\", \"executionProperties\":{\"key0\":\"val0\"},\"shared\":false,\"forceNew\":false}" -H "Content-Type:application/json" http://localhost:8080/api/executions/
 ~~~~
 
 ### End Execution
