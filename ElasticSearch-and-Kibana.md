@@ -6,11 +6,7 @@
 
 The Difido is using Elastic for keeping the metadata of all the tests. You can easily query the data to get insights of your test execution history.
 
-You don't need to do anything for Difido to store the data. The Elasticsearch is embedded in the Difido server and the data is stored automatically. 
-
-It may be useful to use an external Elasticserch instead of the embedded one. This is mandatory if you want to use some Elastic advanced features like *calculated fields*.
-
-The configuration of the external Elastic is done via the [[server configuration file|Server-Configuration]]
+While older versions of Elastic allows embedding the server in other Java applications, this is no longer possible. To connect Difido to Elastic, set the connectivity details in the [[server configuration file|Server-Configuration]]
 
 
 To query the data, you can use the REST API that is exposed by the Difido server as described in the [[server api|Server-API#elastic-resource]] section. But a better way would be to use the Kibana project as described in the following section.
@@ -21,9 +17,7 @@ A nice way to visualize the data is to use the [[Kibana|https://www.elastic.co/p
 
 ### Installation
 
-Unlike the Elastic, the Kibana is not embedded in the Difido server and you will need to download it. 
-
-**Notice:**: Difido is using an old version of Elastic, so you can not use the latest version of Kiana. The latest version that supported is [4.5.4](https://www.elastic.co/downloads/past-releases/kibana-4-5-4).
+Download Kibana with the same version as your Elasticsearch. 
 
 If Kibana is installed at the same machine of the Difido server, it will discover it automatically. If not, open the **[kibana root]/config/kibana.yml** and set the **elasticsearch.url** with the correct location of the server. You can now launch Kibana by executing the **[kibana root]/bin/kibana** file.
 
