@@ -18,6 +18,7 @@
     * [[Building the Server|Building-the-server-from-sources]]
     * High Level Architecture    
     * [[Server API|Server-API]]
+    * [[H2 Server|H2-Server]]
     * [[Developing Plugins|Developing-Plugins]]
     * [[Elastic Mapping Definitions|Elastic-Mapping-Definitions]]
     * [[Contributing Code|Contributing-Code]]
