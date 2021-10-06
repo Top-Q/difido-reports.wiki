@@ -11,6 +11,130 @@ While older versions of Elastic allows embedding the server in other Java applic
 
 To query the data, you can use the REST API that is exposed by the Difido server as described in the [[server api|Server-API#elastic-resource]] section. But a better way would be to use the Kibana project as described in the following section.
 
+### Elastic version
+Cuurently the default support for Elastic is version 5
+to use version 6 please chenge mapping file on difido server (`<DIFIDO-ROOT-FOLDER>/config/mapping.json`)
+```
+{
+        "settings": {
+                "index": {
+                        "number_of_shards": 2,
+                        "number_of_replicas": 1
+                }
+        },
+        "mappings": {
+                "test": {
+                        "properties": {
+                                "name": {
+                                        "type": "keyword",
+                                        "index": "true"
+                                },
+                                "uid": {
+                                        "type": "keyword",
+                                        "index": "true"
+                                },
+                                "parent": {
+                                        "type": "keyword",
+                                        "index": "true"
+                                },
+                                "status": {
+                                        "type": "keyword",
+                                        "index": "true"
+                                },
+                                "url": {
+                                        "type": "keyword",
+                                        "index": "true"
+                                },
+                                "description": {
+                                        "type": "keyword",
+                                        "index": "true"
+                                },
+                                "execution": {
+                                        "type": "keyword",
+                                        "index": "true"
+                                },
+                                "executionId": {
+                                        "type": "long"
+                                },
+                                "executionDuration": {
+                                        "type": "long"
+                                },
+                                "machine": {
+                                        "type": "keyword",
+                                        "index": "true"
+                                },
+                                "timestamp": {
+                                        "type": "date",
+                                        "format": "yyyy/MM/dd HH:mm:ss"
+                                },
+                                "executionTimestamp": {
+                                        "type": "date",
+                                        "format": "yyyy/MM/dd HH:mm:ss"
+                                },
+                                "duration": {
+                                        "type": "long"
+                                }
+                        },
+                        "dynamic_templates": [
+                                {
+                                        "long_prop": {
+                                                "match": "long_*",
+                                                "match_mapping_type": "string",
+                                                "mapping": {
+                                                        "type": "long",
+                                                        "index": "true"
+                                                }
+                                        }
+                                },
+                                {
+                                        "int_prop": {
+                                                "match": "int_*",
+                                                "match_mapping_type": "string",
+                                                "mapping": {
+                                                        "type": "integer",
+                                                        "index": "true"
+                                                }
+                                        }
+                                },
+                                {
+                                        "double_prop": {
+                                                "match": "double_*",
+                                                "match_mapping_type": "string",
+                                                "mapping": {
+                                                        "type": "double",
+                                                        "index": "true"
+                                                }
+                                        }
+                                },
+                                {
+                                        "date_prop": {
+                                                "match": "date_*",
+                                                "match_mapping_type": "string",
+                                                "mapping": {
+                                                        "type": "date",
+                                                        "index": "true",
+                                                        "format": "yyyy/MM/dd HH:mm:ss"
+                                                }
+                                        }
+                                },
+                                {
+                                        "notanalyzed": {
+                                                "match": "*",
+                                                "unmatch": "^(long_|int_|double_|date_)$",
+                                                "match_mapping_type": "string",
+                                                "mapping": {
+                                                        "type": "keyword",
+                                                        "index": "true"
+                                                }
+                                        }
+                                }
+                        ]
+                }
+        }
+}
+```
+Version 7: TBD
+
 ## Kibana
 
 A nice way to visualize the data is to use the [[Kibana|https://www.elastic.co/products/kibana]] project. Kibana allows you to easily create different data visualizations, like pie charts and graphs and to combine them to dashboards. The server comes with predefined dashboard that you can use an example.
@@ -20,6 +144,8 @@ A nice way to visualize the data is to use the [[Kibana|https://www.elastic.co/p
 Download Kibana with the same version as your Elasticsearch. 
 
 If Kibana is installed at the same machine of the Difido server, it will discover it automatically. If not, open the **[kibana root]/config/kibana.yml** and set the **elasticsearch.url** with the correct location of the server. You can now launch Kibana by executing the **[kibana root]/bin/kibana** file.
+
+Note:At least Kibana major version and Elastic major version should be identical 
 
 ### Usage
 
