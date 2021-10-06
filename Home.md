@@ -8,7 +8,7 @@ The project includes three parts.
 * Binders for various frameworks, like TestNG, NUnit, JSystem and others. The binder generates real time, local HTML report. 
 * Server that allows you to see all the reports from one central location. The reports are shown in real time so you can see the status of all your tests in the whole lab without waiting for the executions to end.
 * Uses [Elasticsearch](https://www.elastic.co/) server as Difido BI database. All the data is stored in the Elasticsearch engine and you can use [Kibana](https://www.elastic.co/products/kibana) or any other tool to get important BI on your executions history. 
-Note: Before using difido you may want to install [Elasticsearch](https://www.elastic.co/), currently supported ES version 5, for version 6 please refer to Difido-elasticsearch wiki page.  
+Note: Before using difido you may want to install [Elasticsearch](https://www.elastic.co/), currently supported ES version 5, for version 6 please refer to Difido-elasticsearch [wiki](https://github.com/Top-Q/difido-reports/wiki/ElasticSearch-and-Kibana) page.  
 
 ## The HTML Report
 
