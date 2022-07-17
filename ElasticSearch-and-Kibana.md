@@ -142,6 +142,11 @@ to use version 7 please change mapping file on Difido server (`<DIFIDO-ROOT-FOLD
 }
 ```
 
+Difido does not yet supports *xpack security*, so to avoid annoying messages in the log, you can disable the security in your nodes by adding the following line to your **elasticsearch.yml** file:
+
+```
+xpack.security.enabled: false
+```
 
 ## Kibana
 
