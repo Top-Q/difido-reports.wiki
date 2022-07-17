@@ -12,128 +12,136 @@ While older versions of Elastic allows embedding the server in other Java applic
 To query the data, you can use the REST API that is exposed by the Difido server as described in the [[server api|Server-API#elastic-resource]] section. But a better way would be to use the Kibana project as described in the following section.
 
 ### Elastic version
-Cuurently the default support for Elastic is version 5
-to use version 6 please chenge mapping file on difido server (`<DIFIDO-ROOT-FOLDER>/config/mapping.json`)
+From version 3.1.00 Difido supports Elastic version 7.x and up. If you are using older versions of Elastic and you wish to upgrade, please notice the Elastic [removed the support for mapping types](https://www.elastic.co/guide/en/elasticsearch/reference/current/removal-of-types.html) so you will need to update the mapping accordingly. 
+to use version 7 please change mapping file on Difido server (`<DIFIDO-ROOT-FOLDER>/config/mapping.json`)
 ```
 {
-        "settings": {
-                "index": {
-                        "number_of_shards": 2,
-                        "number_of_replicas": 1
-                }
-        },
-        "mappings": {
-                "test": {
-                        "properties": {
-                                "name": {
-                                        "type": "keyword",
-                                        "index": "true"
-                                },
-                                "uid": {
-                                        "type": "keyword",
-                                        "index": "true"
-                                },
-                                "parent": {
-                                        "type": "keyword",
-                                        "index": "true"
-                                },
-                                "status": {
-                                        "type": "keyword",
-                                        "index": "true"
-                                },
-                                "url": {
-                                        "type": "keyword",
-                                        "index": "true"
-                                },
-                                "description": {
-                                        "type": "keyword",
-                                        "index": "true"
-                                },
-                                "execution": {
-                                        "type": "keyword",
-                                        "index": "true"
-                                },
-                                "executionId": {
-                                        "type": "long"
-                                },
-                                "executionDuration": {
-                                        "type": "long"
-                                },
-                                "machine": {
-                                        "type": "keyword",
-                                        "index": "true"
-                                },
-                                "timestamp": {
-                                        "type": "date",
-                                        "format": "yyyy/MM/dd HH:mm:ss"
-                                },
-                                "executionTimestamp": {
-                                        "type": "date",
-                                        "format": "yyyy/MM/dd HH:mm:ss"
-                                },
-                                "duration": {
-                                        "type": "long"
-                                }
-                        },
-                        "dynamic_templates": [
-                                {
-                                        "long_prop": {
-                                                "match": "long_*",
-                                                "match_mapping_type": "string",
-                                                "mapping": {
-                                                        "type": "long",
-                                                        "index": "true"
-                                                }
-                                        }
-                                },
-                                {
-                                        "int_prop": {
-                                                "match": "int_*",
-                                                "match_mapping_type": "string",
-                                                "mapping": {
-                                                        "type": "integer",
-                                                        "index": "true"
-                                                }
-                                        }
-                                },
-                                {
-                                        "double_prop": {
-                                                "match": "double_*",
-                                                "match_mapping_type": "string",
-                                                "mapping": {
-                                                        "type": "double",
-                                                        "index": "true"
-                                                }
-                                        }
-                                },
-                                {
-                                        "date_prop": {
-                                                "match": "date_*",
-                                                "match_mapping_type": "string",
-                                                "mapping": {
-                                                        "type": "date",
-                                                        "index": "true",
-                                                        "format": "yyyy/MM/dd HH:mm:ss"
-                                                }
-                                        }
-                                },
-                                {
-                                        "notanalyzed": {
-                                                "match": "*",
-                                                "unmatch": "^(long_|int_|double_|date_)$",
-                                                "match_mapping_type": "string",
-                                                "mapping": {
-                                                        "type": "keyword",
-                                                        "index": "true"
-                                                }
-                                        }
-                                }
-                        ]
-                }
-        }
+	"settings": {
+		"index": {
+			"number_of_shards": 2,
+			"number_of_replicas": 1
+		}
+	},
+	"mappings": {
+		"dynamic_templates": [
+			{
+				"long_prop": {
+					"match": "long_*",
+					"match_mapping_type": "string",
+					"mapping": {
+						"type": "long",
+						"index": false
+					}
+				}
+			},
+			{
+				"int_prop": {
+					"match": "int_*",
+					"match_mapping_type": "string",
+					"mapping": {
+						"type": "integer",
+						"index": false
+					}
+				}
+			},
+			{
+				"double_prop": {
+					"match": "double_*",
+					"match_mapping_type": "string",
+					"mapping": {
+						"type": "double",
+						"index": false
+					}
+				}
+			},
+			{
+				"float_prop": {
+					"match": "float_*",
+					"match_mapping_type": "string",
+					"mapping": {
+						"type": "float",
+						"index": false
+					}
+				}
+			},
+			{
+				"date_prop": {
+					"match": "date_*",
+					"match_mapping_type": "string",
+					"mapping": {
+						"type": "date",
+						"index": false,
+						"format": "yyyy/MM/dd HH:mm:ss"
+					}
+				}
+			},
+			{
+				"notanalyzed": {
+					"match": "*",
+					"unmatch": "^(long_|int_|double_|float_|date_)$",
+					"match_mapping_type": "string",
+					"mapping": {
+						"type": "keyword",
+						"index": true
+					}
+				}
+			}
+		],
+		"properties": {
+			"name": {
+				"type": "keyword",
+				"index": true
+			},
+			"uid": {
+				"type": "keyword",
+				"index": true
+			},
+			"parent": {
+				"type": "keyword",
+				"index": true
+			},
+			"status": {
+				"type": "keyword",
+				"index": true
+			},
+			"url": {
+				"type": "keyword",
+				"index": true
+			},
+			"description": {
+				"type": "keyword",
+				"index": true
+			},
+			"execution": {
+				"type": "keyword",
+				"index": true
+			},
+			"executionId": {
+				"type": "long"
+			},
+			"executionDuration": {
+				"type": "long"
+			},
+			"machine": {
+				"type": "keyword",
+				"index": true
+			},
+			"timestamp": {
+				"type": "date",
+				"format": "yyyy/MM/dd HH:mm:ss"
+			},
+			"executionTimestamp": {
+				"type": "date",
+				"format": "yyyy/MM/dd HH:mm:ss"
+			},
+			"duration": {
+				"type": "long"
+			}
+		}
+	}
 }
 ```
-Version 7: TBD
+
 
 ## Kibana
 
