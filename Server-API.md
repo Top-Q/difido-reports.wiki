@@ -275,6 +275,10 @@ Method: POST
 
 Body: A multipart body with a 'bin' part that stores the binary file
 
+~~~~
+curl --location --request POST 'http://localhost:8080/api/executions/1154/details/7711663154639-1/file' --form 'file=@"/C:/myfile.txt"'
+~~~~
+
 
 ## Reports Resource
 
