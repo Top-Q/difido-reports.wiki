@@ -8,23 +8,14 @@ An example for existing TestNG project that make use of the Difido reports can b
 
 ### Maven
 
-Since Difido is not yet available in the central Maven repositories, you will need to add JSystem as a repository in your project POM file
-~~~~ xml
-<repositories>
-	<repository>
-		<id>topq</id>
-		<url>http://maven.top-q.co.il/content/groups/public</url>
-	</repository>
-</repositories>
-~~~~~
 
 The Difido project
 
 ~~~~~ XML
 <dependency>
-	<groupId>il.co.topq.difido</groupId>
+	<groupId>il.co.top-q.difido</groupId>
 	<artifactId>difido-testng</artifactId>
-	<version>LATEST</version>
+	<version>3.1.01</version>
 </dependency>
 ~~~~~
 
