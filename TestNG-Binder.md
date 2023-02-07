@@ -4,6 +4,8 @@ Difido can use with the TestNG framework to create flexible reports that can be 
 
 An example for existing TestNG project that make use of the Difido reports can be found [here](https://github.com/Top-Q/difido-reports/tree/master/examples/testng-example)
 
+*IMPORTANT*: Difido doesn't support TestNG version 7.x.x. Please use TestNG 6.x.x
+
 ## Adding the Difido to the project
 
 ### Maven
