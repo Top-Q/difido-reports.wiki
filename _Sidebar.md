@@ -13,6 +13,7 @@
     * [[Sending Mails|Sending-Mails]]
     * [[ElasticSearch and Kibana|ElasticSearch-and-Kibana]]
     * [[Running as Linux Service|Running-as-Linux-Service]]
+    * [[Monitoring Web Server API|Monitoring-Web-Server-API]]
     * [[Troubleshooting|Troubleshooting]]
 * Developers
     * [[Building the Server|Building-the-server-from-sources]]
